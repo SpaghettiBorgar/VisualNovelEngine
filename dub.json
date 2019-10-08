@@ -1,0 +1,7 @@
+{
+	"dependencies": {
+		"colorize": "~>1.0.5",
+		"derelict-sdl2": "~>2.1.4"
+	},
+	"name": "visual-novel"
+}
